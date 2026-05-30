@@ -1,0 +1,3 @@
+billing.team@company.org
+hr.recruitment@business.co.in
+support@example.com

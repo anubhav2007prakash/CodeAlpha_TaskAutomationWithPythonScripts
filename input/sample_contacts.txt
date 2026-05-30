@@ -1,0 +1,11 @@
+Customer Support Contacts
+
+Please contact support@example.com for general questions.
+For billing issues, write to billing.team@company.org.
+You can also reach our HR department at hr.recruitment@business.co.in.
+
+Duplicate email for testing: support@example.com
+Invalid samples that should not be extracted:
+admin@
+wrong.email.com
+test@domain

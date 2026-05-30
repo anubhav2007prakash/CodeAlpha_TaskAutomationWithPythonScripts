@@ -1,0 +1,14 @@
+Contact List
+
+For general help, email support@example.com.
+For sales questions, contact sales.team@company.org.
+For job openings, write to hr.recruitment@business.co.in.
+
+Duplicate email for testing: support@example.com
+Another team member: john.doe123@gmail.com
+Project updates: updates-2026@newsletter.net
+
+Invalid examples that should not be extracted:
+admin@
+wrong.email.com
+test@domain
